@@ -1,7 +1,7 @@
 release:
   release_date: '2026-11-23'
   text: |
-    **These notes apply to Thunderbird version 162 beta 2 released November 25, 2026.**
+    **These notes apply to Thunderbird version 162 beta 3 released November 30, 2026.**
 
     **System Requirements:** [Details](/en-US/thunderbird/162.0beta/system-requirements/)
 
@@ -10,6 +10,7 @@ release:
   groups:
     - ' '
     - 'Fixed in beta 2'
+    - 'Fixed in beta 3'
 
 notes:
   # New
@@ -113,3 +114,14 @@ notes:
   - note: There are no Thunderbird changes requiring release notes in this release
     tag: changed
     group: 2
+
+  # Beta 3
+  # Fixed
+  - note: Grouping multi-folder search results by Location showed no messages
+    tag: fixed
+    bugs: [2093208]
+    group: 3
+  - note: Add-on custom columns could prevent the Search Messages dialog from working
+    tag: fixed
+    bugs: [2093282]
+    group: 3
