@@ -1,7 +1,7 @@
 release:
   release_date: '2026-11-23'
   text: |
-    **These notes apply to Thunderbird version 162 beta 3 released November 30, 2026.**
+    **These notes apply to Thunderbird version 162 beta 4 released December 2, 2026.**
 
     **System Requirements:** [Details](/en-US/thunderbird/162.0beta/system-requirements/)
 
@@ -11,6 +11,7 @@ release:
     - ' '
     - 'Fixed in beta 2'
     - 'Fixed in beta 3'
+    - 'Fixed in beta 4'
 
 notes:
   # New
@@ -125,3 +126,9 @@ notes:
     tag: fixed
     bugs: [2093282]
     group: 3
+
+  # Beta 4
+  # Changed
+  - note: There are no Thunderbird changes requiring release notes in this release
+    tag: changed
+    group: 4
