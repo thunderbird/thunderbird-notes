@@ -97,3 +97,17 @@ notes:
     issues: [12009]
     tag: new
     group: 2
+
+  # Fixed
+  - note: App crashed when opening some emails with a lot of content
+    short_note: App crashed when opening some long emails
+    pull_requests: [12037]
+    issues: [10956]
+    tag: fixed
+    group: 2
+  - note: App crashed on launch when an account had a blank name
+    short_note: App crashed when an account had a blank name
+    pull_requests: [12038]
+    issues: [12018]
+    tag: fixed
+    group: 2
