@@ -1,0 +1,96 @@
+release:
+  release_date: '2026-12-07'
+  text: |
+    **These notes apply to Thunderbird version 163 beta 1 released December 7, 2026.**
+
+    **System Requirements:** [Details](/en-US/thunderbird/163.0beta/system-requirements/)
+
+  import_system_requirements: 153.0beta
+
+  groups:
+    - ' '
+
+notes:
+  # New
+  - note: IMAP keywords set on the server appear as tags in Thunderbird
+    tag: new
+    bugs: [731143]
+  - note: The `-tasks` and `-chat` command-line options open Tasks or Chat at startup
+    tag: new
+    bugs: [2090596]
+
+  # Changed
+  - note: The Sender header is shown when From does not match the OpenPGP signer
+    tag: changed
+    bugs: [1722058]
+  - note: Importing a large profile no longer makes Thunderbird stop responding
+    tag: changed
+    bugs: [2075511]
+
+  # Fixed
+  - note: Thunderbird could crash at startup on Ubuntu 26, especially under KDE
+    tag: fixed
+    bugs: [2096232]
+  - note: The folder pane showed "0 messages total" when the main node was expanded
+    tag: fixed
+    bugs: [1836655]
+  - note: Search folders could be emptied at startup when local folders were not connected
+    tag: fixed
+    bugs: [2011092]
+  - note: The account encryption setting was hidden when automatic encryption was enabled
+    tag: fixed
+    bugs: [2015314]
+  - note: Ctrl+A did not select all messages in the Search Messages dialog
+    tag: fixed
+    bugs: [2099056]
+  - note: Reply and Reply All were slow for large messages
+    tag: fixed
+    bugs: [289644]
+  - note: '"Edit as New Message" failed for IMAP messages in nested subfolders'
+    tag: fixed
+    bugs: [2094640]
+  - note: Saving or discarding a draft could delete an unrelated message
+    tag: fixed
+    bugs: [2098274]
+  - note: '"Reply with Template" was unavailable for IMAP accounts after template creation'
+    tag: fixed
+    bugs: [2066371]
+  - note: Sending to Gmail could hang while an OAuth prompt was pending
+    tag: fixed
+    bugs: [2001898]
+  - note: Sending could fail or never complete after some SMTP server disconnects
+    tag: fixed
+    bugs: [2098519, 2098524, 2100233]
+  - note: Exchange sync could fail when the server invalidated sync state
+    tag: fixed
+    bugs: [2074235]
+  - note: Duplicate sent items were saved on Microsoft Graph accounts
+    tag: fixed
+    bugs: [2094271]
+  - note: Deleting shared IMAP folders could fail or remove them locally too early
+    tag: fixed
+    bugs: [2094066, 2094067]
+  - note: A garbled duplicate Trash folder was created for non-ASCII IMAP folder names
+    tag: fixed
+    bugs: [2094749]
+  - note: Downloading headers of large IMAP folders was very slow
+    tag: fixed
+    bugs: [2096623]
+  - note: Thunderbird could crash during IMAP operations
+    tag: fixed
+    bugs: [2084190]
+  - note: Matrix could not restore backups or send to encrypted rooms with a security key
+    tag: fixed
+    bugs: [1760204]
+  - note: The scam warning was not shown for messages opened from EML files
+    tag: fixed
+    bugs: [2003503]
+  - note: Calendar's current day did not update to today after midnight
+    tag: fixed
+    bugs: [1932135]
+  - note: Resizing the Today Pane task panel could hide the status bar
+    tag: fixed
+    bugs: [2044916]
+  - note: Visual and UX improvements
+    tag: fixed
+    bugs: [2085533, 2096259, 2096364]
