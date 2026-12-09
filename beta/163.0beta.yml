@@ -1,7 +1,7 @@
 release:
   release_date: '2026-12-07'
   text: |
-    **These notes apply to Thunderbird version 163 beta 1 released December 7, 2026.**
+    **These notes apply to Thunderbird version 163 beta 2 released December 9, 2026.**
 
     **System Requirements:** [Details](/en-US/thunderbird/163.0beta/system-requirements/)
 
@@ -9,6 +9,7 @@ release:
 
   groups:
     - ' '
+    - 'Fixed in beta 2'
 
 notes:
   # New
@@ -94,3 +95,9 @@ notes:
   - note: Visual and UX improvements
     tag: fixed
     bugs: [2085533, 2096259, 2096364]
+
+  # Beta 2
+  # Changed
+  - note: There are no Thunderbird changes requiring release notes in this release
+    tag: changed
+    group: 2
