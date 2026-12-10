@@ -7,12 +7,15 @@ release:
   groups:
     - ' '
     - 'Fixed in beta 2'
+    - 'Fixed in beta 3'
 
   releases:
     - version: '27.0b1'
       release_date: '2026-11-30'
     - version: '27.0b2'
       release_date: '2026-12-07'
+    - version: '27.0b3'
+      release_date: '2026-12-14'
 
 notes:
   # Beta 1
@@ -111,3 +114,12 @@ notes:
     issues: [12018]
     tag: fixed
     group: 2
+
+  # Beta 3
+  # Fixed
+  - note: Account settings crashed when a notification channel had been removed
+    short_note: Account settings crashed when a notification channel had been removed
+    pull_requests: [12074]
+    issues: [11907]
+    tag: fixed
+    group: 3
