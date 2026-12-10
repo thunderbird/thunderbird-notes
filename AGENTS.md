@@ -25,7 +25,28 @@ precedence for `android_beta/` and `android_release/`.
   - Drop entries for features that are not enabled on the target channel
     (see rule 3 below). Remove the `(Beta only) ` prefix only if the feature
     is now enabled on the target channel; otherwise drop the entry.
+  - Drop `fixed` entries for bugs that only ever affected beta. Check the
+    bug's tracking flags: if `cf_status_thunderbird_<N>` (the version being
+    released) is `affected` but `cf_status_thunderbird_<N-1>` is not
+    `affected`, the bug is assumed never to have reached the release channel,
+    so it needs no release note. For example, for 163, a bug with
+    `cf_status_thunderbird_163` affected and `cf_status_thunderbird_162` not
+    affected is dropped. Fetch the flags in one REST request, as described
+    under "Selecting notes". If the flags are missing or ambiguous, flag the
+    bug rather than dropping it.
   - If a bug has no note in any beta file, flag it rather than writing one.
+
+## Release dates
+
+Release dates (Desktop and Android) are on the public Thunderbird release
+calendar:
+https://calendar.google.com/calendar/embed?src=c_f7b7f2cea6f65593ef05afaf2abfcfb48f87e25794468cd4a19d16495d17b6d1%40group.calendar.google.com&ctz=America%2FNew_York
+
+Use it when a notes file needs a `release_date` (and the release date mentioned in its `text`). The embed page is rendered
+with JavaScript, so if it can't be read, fetch the calendar's public iCal feed
+instead:
+`https://calendar.google.com/calendar/ical/c_f7b7f2cea6f65593ef05afaf2abfcfb48f87e25794468cd4a19d16495d17b6d1%40group.calendar.google.com/public/basic.ics`
+If neither can be read, flag the date as unverified rather than guessing.
 
 ## Finding bugs for a beta
 
