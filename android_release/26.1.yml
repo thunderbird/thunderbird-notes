@@ -1,0 +1,38 @@
+release:
+  release_date: '2026-12-14'
+  text: >
+    **These notes apply to Thunderbird for Android version 26.1 released December 14th, 2026.**
+
+  releases:
+    - version: '26.1'
+      release_date: '2026-12-14'
+
+notes:
+  # New
+  - note: End of year donation appeal is shown, with support for K-9 Mail
+    short_note: End of year donation appeal is shown, with support for K-9 Mail
+    pull_requests: [12080]
+    issues: [12010]
+    tag: new
+
+  # Fixed
+  - note: Debug logs could include account credentials when sensitive logging was off
+    short_note: Debug logs could include account credentials
+    pull_requests: [12058]
+    issues: [11919]
+    tag: fixed
+  - note: Account settings crashed when a notification channel had been removed
+    short_note: Account settings crashed when a notification channel had been removed
+    pull_requests: [12075]
+    issues: [11907]
+    tag: fixed
+  - note: App crashed on launch when an account had a blank name
+    short_note: App crashed when an account had a blank name
+    pull_requests: [12118]
+    issues: [12018]
+    tag: fixed
+  - note: App crashed when opening some emails with a lot of content
+    short_note: App crashed when opening some long emails
+    pull_requests: [12121]
+    issues: [10956]
+    tag: fixed
