@@ -79,7 +79,7 @@ above for `release/` and `esr/`):
    Make as few Bugzilla requests as possible:
    - Fetch all bugs in a single public REST API request, limited to the
      fields you need, e.g.
-     `https://bugzilla.mozilla.org/rest/bug?id=111,222,333&include_fields=id,summary,status,resolution,target_milestone,cf_status_thunderbird_<N>`
+     `https://bugzilla.mozilla.org/rest/bug?id=111,222,333&include_fields=id,summary,status,resolution,target_milestone,cf_status_thunderbird_<N>,cf_tracking_thunderbird_relnote`
      Field names must be explicit (wildcards are silently ignored); replace
      `<N>` with the target version, e.g. `cf_status_thunderbird_161` or
      `cf_status_thunderbird_esr153`.
@@ -88,6 +88,17 @@ above for `release/` and `esr/`):
    - Do not re-fetch a bug already retrieved in the current session unless
      its landing status needs rechecking.
    - Prefer the REST API over scraping bug pages in HTML.
+   - Check each bug's `cf_tracking_thunderbird_relnote` value (the
+     "relnote-thunderbird" tracking flag). Tell the user only which bugs have
+     it set to `?`; do not mention bugs with any other value.
+   - For each bug with the flag set to `?`, fetch its comments (batched where
+     possible) and find the "Release Note Request" comment. Use its
+     `[Suggested wording]` as the basis for the note, and its
+     `[Why is this notable]` for context. Rewrite the wording to meet the
+     "Writing rules" (80 characters or fewer, correct tense, no trailing
+     period), and keep the tag and meaning accurate to the landed patch. If
+     there is no such comment, or the suggestion is blank or inaccurate, draft
+     the note as usual and say so.
 2. Recommend notes for meaningful user-facing features, behavior changes, and
    fixes. Exclude internal refactoring, build changes, and test-only work unless
    they also change user-facing behavior.
